@@ -15,4 +15,5 @@
 
 ## Author
 * Chang Liu - cliu20@student.unimelb.edu.au
-
+Word polishing
+* Saharsha and Xinyu Li
