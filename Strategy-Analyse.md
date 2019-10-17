@@ -49,5 +49,5 @@ Sometimes the food is not equally distributed within the layout. When the number
 
 
 *  [Home Page](Home)
-*  [Previous Page](Approximate Q Function)
+*  [Previous Page](approximate-q-function)
 *  [Next Page]()
