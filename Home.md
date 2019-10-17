@@ -3,9 +3,9 @@
 ## Group AISquad
 
 * [1. Introduction and Home](Home)
-* [2. Approximate Q-Function Combine with Decision Tree](Approximate Q Function)
-* [3. Strategy Analyse](Strategy Analyse)
-* [4. Approach Evolution and Experiments](Evolution)
+* [2. Approximate Q-Function Combine with Decision Tree](approximate-q-function)
+* [3. Strategy Analyse](strategy-analyse)
+* [4. Approach Evolution and Experiments](evolution)
 * [5. Feeling and Thinking]()
 
 ![pacman-PAGE-2017]()
