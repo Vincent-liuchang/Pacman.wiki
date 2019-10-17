@@ -10,7 +10,7 @@
 
 ![HomePage](https://github.com/Vincent-liuchang/Pacman/blob/master/aisource/pacman-PAGE-2017.gif)
 
-## Link for YouTube Video
+## Link for YouTube Video(Group Work)
 [Video Presentation](https://www.youtube.com/watch?v=5Im4Ojgyr68&feature=youtu.be)
 
 ## Author
