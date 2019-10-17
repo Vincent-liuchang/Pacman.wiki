@@ -8,7 +8,7 @@
 * [4. Approach Evolution and Experiments](evolution)
 * [5. Feeling and Thinking]()
 
-![HomePage](aisource/pacman-PAGE-2017.gif)
+![HomePage](https://github.com/Vincent-liuchang/Pacman/blob/master/aisource/pacman-PAGE-2017.gif)
 
 ## Link for YouTube Video
 [Video Presentation](https://www.youtube.com/watch?v=5Im4Ojgyr68&feature=youtu.be)
