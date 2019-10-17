@@ -29,4 +29,4 @@ At first we give some initial values for weights of each feature and use a file 
 
 *  [Home Page](Home)
 *  [Previous Page]()
-*  [Next Page](Strategy Analyse)
+*  [Next Page](approximate-q-function)
