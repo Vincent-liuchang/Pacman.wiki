@@ -14,17 +14,17 @@ The rules of pacman game say that the time of the whole game is limited to 1200 
 Our agents will try to create advantages at the borderlines. The first strategy is **Seperating**. We choose two different targets that are closest to the upper bound and lower bound of the layout for agents to chase before they entering the other side. And rewarding a lower value of the feature "distance to a teammate", pacmans would choose different ways even for one single target which may decrease the opportunity of two Pac Man's being stuck by one single ghost. And if the agents spot the enemy at the borderline, they will try to stop it becoming a pacman. This works especially well when our enemy is a single attacker team because if one agent of our side can prevent the only attacker of the other side from crossing the borderline, the other team will be impossible to eat our food but the other agent of our team still have the chance to score.
 
 However, if the opponents succeded in trapping our agents at the border, our agents would try to run away from the enemy ghost and randomly select a new way to the food on the other side.
-![ectangle](uploads/bf228b75cc7d670bcb27ce68af1b8c9e/ectangle.gif)
+![ectangle](https://github.com/Vincent-liuchang/Pacman/blob/master/aisource/ectangle.gif)
 
 Another strategy is **Eating Back**. Even after the agents have crossed the border, they will still pay attention to if there are enemies near the borderline that could be eaten if going back. This strategy could sometimes create huge advantages.
-![EatingBack](uploads/1390af6722451c2ccb846c27d6ffd853/EatingBack.gif)
+![EatingBack](https://github.com/Vincent-liuchang/Pacman/blob/master/aisource/EatingBack.gif)
 
 ## Cooperation and Work Division Between Attackers
 #### Cooperation
 Strategic cooperation gives us a big advantage over the other team. There are two attacking modes in our system. One is **single attacker mode** and the other is **double offensive agents mode**. In **single attacker mode**, the agents will eat food while being chased, and try to eat all safe food that judged in the game initial period. But in **double offensive agents mode**, the attackers will go back while being chased and create space for the team mate. In other words, the agents will try to attract the enemies’ attention and tangle with the ghost at the border.
 
 Also, we have a **saving strategy** that guides our agents to eat the capsule first if there are any capsules left. While chasing the capsule, the agents will avoid going into the area that traps teammates. 
-![Friend-Saving](uploads/8d3ca184eb1d2f0afc3ab4a96cff39e0/Friend-Saving.gif)
+![Friend-Saving](https://github.com/Vincent-liuchang/Pacman/blob/master/aisource/Friend-Saving.gif)
 
 Since the vision of the map is sharing between agents, once an agent spots the enemy, it will tell the other one to perceive the enemies and their surrounding girds as walls and find a new route.
 
@@ -41,11 +41,11 @@ We classified food into two categories, **safe food** and **dangerous food**. Sa
 
 So what is safe food? We perceive the food as walls and see if there are two opposite ways out. If there are, we name this kind of food as **safe food**. Therefore, food in the dead end and corners is defined as **dangerous food**:
 
-<img src="uploads/fff30deb8026697054ae4e63eed954b6/Screenshot_2019-10-16_at_10.26.12_am.png" width = "300" />
+![foodSafety](https://github.com/Vincent-liuchang/Pacman/blob/master/aisource/foodsafety.png)
 
 ## Back to Defence
 Sometimes the food is not equally distributed within the layout. When the number of food is decreasing, there is no need for two agents chasing the rest of food together. One agent can go back to home territory and try to trap the opponents. This strategy holds significant influence on the final sprint, and reduces the risk of both agents being trapped on the way home.
-![GobackFirst](uploads/cb24ab8ee3663abc7fd3ad1bbb4a8226/GobackFirst.gif)
+![GobackFirst](https://github.com/Vincent-liuchang/Pacman/blob/master/aisource/GobackFirst.gif)
 
 
 *  [Home Page](Home)
